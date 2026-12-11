@@ -2,6 +2,8 @@
 
 Catering site for **Tacos León**, a San Antonio taqueria (est. 2015). Built with React, Vite and [Motion](https://motion.dev) (formerly Framer Motion). English and Spanish, with a booking form handled by Netlify Forms.
 
+**Live site:** https://tacos-leon-site.netlify.app
+
 ## Run it on your computer
 
 ```bash
