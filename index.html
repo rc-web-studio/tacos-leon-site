@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tacos León · Taco catering in San Antonio, TX</title>
+    <meta name="description" content="Tacos León brings the trompo, the plancha and a full toppings bar to weddings, quinceañeras, corporate events and private parties in San Antonio. Est. 2015." />
+    <meta property="og:title" content="Tacos León · Taco catering in San Antonio" />
+    <meta property="og:description" content="Street tacos carved live at your event. Book the taco station." />
+    <meta property="og:image" content="/images/trompo.jpg" />
+    <meta name="theme-color" content="#0B0907" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <!--
+      Hidden copy of the booking form so Netlify can detect it at deploy time.
+      The real form is rendered by React and posts to the same "booking" form.
+    -->
+    <form name="booking" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input name="bot-field" />
+      <input name="name" />
+      <input name="contact" />
+      <input name="date" />
+      <input name="type" />
+      <input name="package" />
+      <input name="guests" />
+      <input name="toppings" />
+      <input name="addons" />
+      <input name="language" />
+      <textarea name="notes"></textarea>
+    </form>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
